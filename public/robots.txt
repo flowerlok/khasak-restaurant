@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khasak-premium-shijuthampi-8322.vercel.app/sitemap.xml
